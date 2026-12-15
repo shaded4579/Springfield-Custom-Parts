@@ -1,28 +1,30 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact Us</title>
+<title>Contact Springfield Custom Parts</title>
+
 <link rel="stylesheet" href="css/style.css">
+
 </head>
 
 <body>
 
 <header>
-<h1>Contact Springfield Custom Parts</h1>
+    <h1>Contact Springfield Custom Parts</h1>
 </header>
 
 <nav>
-<a href="index.html">Home</a>
-<a href="about.html">About</a>
-<a href="services.html">Services</a>
-<a href="gallery.html">Gallery</a>
-<a href="contact.html">Contact</a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
 </nav>
 
 <section class="contact-banner">
-<img src="images/contact-banner.jpg">
+    <img src="images/contact-banner.jpg" alt="Springfield Custom Parts">
 </section>
 
 <section class="section">
@@ -30,27 +32,74 @@
 
 <h2>Request a Quote</h2>
 
-<form>
+<p style="font-size:18px; margin-bottom:30px;">
+Need a replacement part nobody manufactures anymore?
+Bring us your broken component and we'll evaluate whether it can be
+scanned, reverse engineered, and reproduced.
+</p>
 
-<input type="text" placeholder="Your Name">
+<form action="https://formsubmit.co/jdsc4579@gmail.com" method="POST">
 
-<input type="email" placeholder="Your Email">
+    <input type="hidden" name="_subject"
+           value="New Springfield Custom Parts Quote Request">
 
-<input type="text" placeholder="Equipment or Device">
+    <input type="hidden" name="_captcha"
+           value="false">
 
-<textarea rows="6" placeholder="Describe your broken part and what it belongs to"></textarea>
+    <input type="hidden" name="_template"
+           value="table">
 
-<button type="submit">Send Request</button>
+    <input type="text"
+           name="Name"
+           placeholder="Your Name"
+           required>
+
+    <input type="email"
+           name="Email"
+           placeholder="Your Email Address"
+           required>
+
+    <input type="text"
+           name="Phone"
+           placeholder="Your Phone Number">
+
+    <input type="text"
+           name="Equipment"
+           placeholder="Machine, Vehicle, Appliance, or Equipment">
+
+    <textarea
+        name="Description"
+        rows="8"
+        placeholder="Describe the broken part and what it belongs to."
+        required></textarea>
+
+    <button type="submit">
+        Request Quote
+    </button>
 
 </form>
 
+<hr style="margin:40px 0;">
+
 <h3>Springfield Custom Parts</h3>
 
-<p>Springfield, Oregon</p>
+<p>
+Serving Springfield, Eugene, and surrounding Oregon communities.
+</p>
 
-<p>Email: jdsc4579@gmail.com</p>
+<p>
+Email:
+<a href="mailto:jdsc4579@gmail.com">
+jdsc4579@gmail.com
+</a>
+</p>
 
-<p>Phone: (541) 541-790-1722</p>
+<p>
+Phone:
+<a href="tel:+15417901722">
+Your Phone Number Here
+</a>
+</p>
 
 </div>
 </section>
